@@ -1,0 +1,8 @@
+[/Script/EngineSettings.GeneralProjectSettings]
+ProjectID=E4A1B2C3D4E5F60718293A4B5C6D7E8F
+ProjectName=HolographicRubyRose
+ProjectVersion=1.0.0
+
+[/Script/Engine.AssetManagerSettings]
++PrimaryAssetTypesToScan=(PrimaryAssetType="GameFeatureData",AssetBaseClass="/Script/GameFeatures.GameFeatureData",bHasBlueprintClasses=False,bIsEditorOnly=False,Directories=((Path="/Game/Unused")),Rules=(Priority=-1,ChunkId=-1,bApplyRecursively=True,CookRule=AlwaysCook))
+

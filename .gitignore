@@ -72,3 +72,50 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+
+# Build files
+Build/
+
+# IDE
+*.sln
+*.VC.db
+*.suo
+
+# Blender
+*.blend1
+*.blend2
+
+# React / Node
+node_modules/
+dist/
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Packaged Unreal builds
+Packaged/
+Build/
+
+# Unreal generated binaries
+*.ucas
+*.pak
+*.utoc
+*.sig

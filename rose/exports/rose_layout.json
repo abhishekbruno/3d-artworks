@@ -1,0 +1,448 @@
+{
+  "rose_clearance_cm": 10.0,
+  "flower_center_cm": [
+    7.5906,
+    -1.049,
+    53.0
+  ],
+  "glb_full": "D:\\art work\\rose\\exports\\HolographicRubyRose_Full.glb",
+  "platform": {
+    "name": "SM_CircularPlatform",
+    "fbx_path": "D:\\art work\\rose\\exports\\SM_CircularPlatform.fbx",
+    "triangles": 26592
+  },
+  "stem": {
+    "name": "SM_Rose_Stem",
+    "fbx_path": "D:\\art work\\rose\\exports\\SM_Rose_Stem.fbx",
+    "triangles": 54312
+  },
+  "leaves": {
+    "name": "SM_Rose_Leaves",
+    "fbx_path": "D:\\art work\\rose\\exports\\SM_Rose_Leaves.fbx",
+    "triangles": 31920
+  },
+  "shadow_proxy": {
+    "name": "SM_Rose_ShadowProxy",
+    "fbx_path": "D:\\art work\\rose\\exports\\SM_Rose_ShadowProxy.fbx",
+    "triangles": 12852
+  },
+  "petals": [
+    {
+      "index": 1,
+      "name": "SM_Rose_Petal_01_Central",
+      "ring": "Central",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_01_Central.fbx",
+      "pivot_cm": [
+        9.0974,
+        -0.934,
+        61.7395
+      ],
+      "yaw_deg": 4.3631,
+      "triangles": 4544
+    },
+    {
+      "index": 2,
+      "name": "SM_Rose_Petal_02_Central",
+      "ring": "Central",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_02_Central.fbx",
+      "pivot_cm": [
+        8.7355,
+        -1.5013,
+        61.5761
+      ],
+      "yaw_deg": -21.5545,
+      "triangles": 4544
+    },
+    {
+      "index": 3,
+      "name": "SM_Rose_Petal_03_Central",
+      "ring": "Central",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_03_Central.fbx",
+      "pivot_cm": [
+        9.5294,
+        -1.1897,
+        61.2433
+      ],
+      "yaw_deg": -4.1514,
+      "triangles": 4544
+    },
+    {
+      "index": 4,
+      "name": "SM_Rose_Petal_04_Central",
+      "ring": "Central",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_04_Central.fbx",
+      "pivot_cm": [
+        8.5025,
+        -0.681,
+        61.2061
+      ],
+      "yaw_deg": 21.9772,
+      "triangles": 4544
+    },
+    {
+      "index": 5,
+      "name": "SM_Rose_Petal_05_Central",
+      "ring": "Central",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_05_Central.fbx",
+      "pivot_cm": [
+        9.038,
+        -2.0192,
+        60.8827
+      ],
+      "yaw_deg": -33.8341,
+      "triangles": 4544
+    },
+    {
+      "index": 6,
+      "name": "SM_Rose_Petal_06_Central",
+      "ring": "Central",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_06_Central.fbx",
+      "pivot_cm": [
+        9.55,
+        -0.4799,
+        60.6171
+      ],
+      "yaw_deg": 16.1955,
+      "triangles": 4544
+    },
+    {
+      "index": 7,
+      "name": "SM_Rose_Petal_07_Inner",
+      "ring": "Inner",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_07_Inner.fbx",
+      "pivot_cm": [
+        7.9141,
+        -1.3592,
+        59.8758
+      ],
+      "yaw_deg": -43.7923,
+      "triangles": 5056
+    },
+    {
+      "index": 8,
+      "name": "SM_Rose_Petal_08_Inner",
+      "ring": "Inner",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_08_Inner.fbx",
+      "pivot_cm": [
+        9.5016,
+        -1.6528,
+        59.3962
+      ],
+      "yaw_deg": -17.5336,
+      "triangles": 5056
+    },
+    {
+      "index": 9,
+      "name": "SM_Rose_Petal_09_Inner",
+      "ring": "Inner",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_09_Inner.fbx",
+      "pivot_cm": [
+        8.479,
+        -0.1505,
+        59.3328
+      ],
+      "yaw_deg": 45.3226,
+      "triangles": 5056
+    },
+    {
+      "index": 10,
+      "name": "SM_Rose_Petal_10_Inner",
+      "ring": "Inner",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_10_Inner.fbx",
+      "pivot_cm": [
+        8.2016,
+        -2.2044,
+        59.1058
+      ],
+      "yaw_deg": -62.1298,
+      "triangles": 5056
+    },
+    {
+      "index": 11,
+      "name": "SM_Rose_Petal_11_Inner",
+      "ring": "Inner",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_11_Inner.fbx",
+      "pivot_cm": [
+        9.7373,
+        -0.7641,
+        58.6626
+      ],
+      "yaw_deg": 7.5584,
+      "triangles": 5056
+    },
+    {
+      "index": 12,
+      "name": "SM_Rose_Petal_12_Inner",
+      "ring": "Inner",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_12_Inner.fbx",
+      "pivot_cm": [
+        7.3465,
+        -0.6435,
+        58.7981
+      ],
+      "yaw_deg": 121.0421,
+      "triangles": 5056
+    },
+    {
+      "index": 13,
+      "name": "SM_Rose_Petal_13_Inner",
+      "ring": "Inner",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_13_Inner.fbx",
+      "pivot_cm": [
+        9.1246,
+        -2.4177,
+        58.2507
+      ],
+      "yaw_deg": -41.741,
+      "triangles": 5056
+    },
+    {
+      "index": 14,
+      "name": "SM_Rose_Petal_14_Inner",
+      "ring": "Inner",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_14_Inner.fbx",
+      "pivot_cm": [
+        9.0241,
+        0.2545,
+        58.0701
+      ],
+      "yaw_deg": 42.2799,
+      "triangles": 5056
+    },
+    {
+      "index": 15,
+      "name": "SM_Rose_Petal_15_Middle",
+      "ring": "Middle",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_15_Middle.fbx",
+      "pivot_cm": [
+        7.2446,
+        -1.8054,
+        57.4155
+      ],
+      "yaw_deg": -114.5763,
+      "triangles": 6272
+    },
+    {
+      "index": 16,
+      "name": "SM_Rose_Petal_16_Middle",
+      "ring": "Middle",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_16_Middle.fbx",
+      "pivot_cm": [
+        9.6302,
+        -1.3845,
+        56.8643
+      ],
+      "yaw_deg": -9.3409,
+      "triangles": 6272
+    },
+    {
+      "index": 17,
+      "name": "SM_Rose_Petal_17_Middle",
+      "ring": "Middle",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_17_Middle.fbx",
+      "pivot_cm": [
+        7.5641,
+        0.0889,
+        56.992
+      ],
+      "yaw_deg": 91.333,
+      "triangles": 6272
+    },
+    {
+      "index": 18,
+      "name": "SM_Rose_Petal_18_Middle",
+      "ring": "Middle",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_18_Middle.fbx",
+      "pivot_cm": [
+        8.114,
+        -2.5945,
+        56.6701
+      ],
+      "yaw_deg": -71.2882,
+      "triangles": 6272
+    },
+    {
+      "index": 19,
+      "name": "SM_Rose_Petal_19_Middle",
+      "ring": "Middle",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_19_Middle.fbx",
+      "pivot_cm": [
+        9.4634,
+        -0.2087,
+        56.3128
+      ],
+      "yaw_deg": 24.1656,
+      "triangles": 6272
+    },
+    {
+      "index": 20,
+      "name": "SM_Rose_Petal_20_Middle",
+      "ring": "Middle",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_20_Middle.fbx",
+      "pivot_cm": [
+        6.6032,
+        -1.0465,
+        56.5288
+      ],
+      "yaw_deg": 179.8547,
+      "triangles": 6272
+    },
+    {
+      "index": 21,
+      "name": "SM_Rose_Petal_21_Middle",
+      "ring": "Middle",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_21_Middle.fbx",
+      "pivot_cm": [
+        9.3592,
+        -2.2647,
+        55.8947
+      ],
+      "yaw_deg": -34.5033,
+      "triangles": 6272
+    },
+    {
+      "index": 22,
+      "name": "SM_Rose_Petal_22_Middle",
+      "ring": "Middle",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_22_Middle.fbx",
+      "pivot_cm": [
+        8.2128,
+        0.6073,
+        55.9044
+      ],
+      "yaw_deg": 69.408,
+      "triangles": 6272
+    },
+    {
+      "index": 23,
+      "name": "SM_Rose_Petal_23_Middle",
+      "ring": "Middle",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_23_Middle.fbx",
+      "pivot_cm": [
+        7.0434,
+        -2.5294,
+        55.8276
+      ],
+      "yaw_deg": -110.2842,
+      "triangles": 6272
+    },
+    {
+      "index": 24,
+      "name": "SM_Rose_Petal_24_Middle",
+      "ring": "Middle",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_24_Middle.fbx",
+      "pivot_cm": [
+        9.8953,
+        -0.8681,
+        55.237
+      ],
+      "yaw_deg": 4.4875,
+      "triangles": 6272
+    },
+    {
+      "index": 25,
+      "name": "SM_Rose_Petal_25_Outer",
+      "ring": "Outer",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_25_Outer.fbx",
+      "pivot_cm": [
+        6.8258,
+        -0.2286,
+        55.0883
+      ],
+      "yaw_deg": 132.9899,
+      "triangles": 6976
+    },
+    {
+      "index": 26,
+      "name": "SM_Rose_Petal_26_Outer",
+      "ring": "Outer",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_26_Outer.fbx",
+      "pivot_cm": [
+        8.2779,
+        -2.5701,
+        54.6601
+      ],
+      "yaw_deg": -65.6833,
+      "triangles": 6976
+    },
+    {
+      "index": 27,
+      "name": "SM_Rose_Petal_27_Outer",
+      "ring": "Outer",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_27_Outer.fbx",
+      "pivot_cm": [
+        8.8382,
+        0.1818,
+        54.4348
+      ],
+      "yaw_deg": 44.6123,
+      "triangles": 6976
+    },
+    {
+      "index": 28,
+      "name": "SM_Rose_Petal_28_Outer",
+      "ring": "Outer",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_28_Outer.fbx",
+      "pivot_cm": [
+        6.4156,
+        -1.5697,
+        54.5573
+      ],
+      "yaw_deg": -156.0989,
+      "triangles": 6976
+    },
+    {
+      "index": 29,
+      "name": "SM_Rose_Petal_29_Outer",
+      "ring": "Outer",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_29_Outer.fbx",
+      "pivot_cm": [
+        9.3921,
+        -1.7713,
+        53.9571
+      ],
+      "yaw_deg": -21.8474,
+      "triangles": 6976
+    },
+    {
+      "index": 30,
+      "name": "SM_Rose_Petal_30_Outer",
+      "ring": "Outer",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_30_Outer.fbx",
+      "pivot_cm": [
+        7.3081,
+        0.4637,
+        54.0716
+      ],
+      "yaw_deg": 100.5778,
+      "triangles": 6976
+    },
+    {
+      "index": 31,
+      "name": "SM_Rose_Petal_31_Outer",
+      "ring": "Outer",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_31_Outer.fbx",
+      "pivot_cm": [
+        7.1829,
+        -2.6351,
+        53.8539
+      ],
+      "yaw_deg": -104.4138,
+      "triangles": 6976
+    },
+    {
+      "index": 32,
+      "name": "SM_Rose_Petal_32_Outer",
+      "ring": "Outer",
+      "fbx_path": "D:\\art work\\rose\\exports\\petals\\SM_Rose_Petal_32_Outer.fbx",
+      "pivot_cm": [
+        9.3992,
+        -0.2862,
+        53.4058
+      ],
+      "yaw_deg": 22.8662,
+      "triangles": 6976
+    }
+  ],
+  "total_triangles_ue": 299064
+}

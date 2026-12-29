@@ -1,0 +1,308 @@
+:root {
+  color-scheme: dark;
+  --bg: #020204;
+  --panel: rgba(8, 8, 13, 0.78);
+  --border: rgba(255, 227, 232, 0.18);
+  --border-strong: rgba(255, 249, 255, 0.45);
+  --accent: #f5a9c5;
+  --text: #fff9ff;
+  --muted: rgba(255, 216, 234, 0.56);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-shell {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #020204;
+}
+
+/* Ultra-minimal discreet toggle pill — keeps presentation pure black & uncluttered! */
+.minimal-toggle-pill {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 227, 232, 0.16);
+  background: rgba(6, 6, 10, 0.42);
+  color: rgba(255, 249, 255, 0.62);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  z-index: 35;
+  transition: all 0.2s ease;
+}
+
+.minimal-toggle-pill:hover,
+.minimal-toggle-pill.open {
+  color: var(--text);
+  background: rgba(14, 12, 20, 0.82);
+  border-color: var(--border-strong);
+}
+
+.hud-panel {
+  position: absolute;
+  top: 56px;
+  right: 16px;
+  width: 238px;
+  padding: 13px;
+  border-radius: 12px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.72);
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.hud-section-title {
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hud-btn {
+  width: 100%;
+  min-width: 0;
+  padding: 7px 8px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.025);
+  color: var(--text);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: all 0.18s ease;
+}
+
+.hud-btn:hover {
+  border-color: var(--border-strong);
+  background: rgba(255, 216, 234, 0.12);
+}
+
+.hud-btn.active {
+  background: linear-gradient(135deg, rgba(197, 29, 70, 0.48), rgba(245, 169, 197, 0.22));
+  border-color: var(--accent);
+}
+
+.hud-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 7px;
+}
+
+.hud-row-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.slider-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.slider-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hud-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(255, 227, 232, 0.18);
+  outline: none;
+}
+
+.hud-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--text);
+  cursor: pointer;
+}
+
+.petal-readout {
+  padding: 6px 8px;
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 227, 232, 0.10);
+  font-size: 10px;
+  color: var(--text);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.petal-readout span {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.wallpaper-exit-hint {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 227, 232, 0.14);
+  background: rgba(6, 6, 10, 0.42);
+  color: rgba(255, 227, 232, 0.55);
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  z-index: 30;
+}
+
+.wallpaper-mode:hover .wallpaper-exit-hint {
+  opacity: 1;
+}
+
+.video-timeline-bar {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(460px, calc(100vw - 48px));
+  height: 2px;
+  border-radius: 999px;
+  background: rgba(255, 227, 232, 0.12);
+  z-index: 25;
+}
+
+.video-timeline-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #c51d46, #f5a9c5, #fff9ff);
+}
+
+.bloom-loader {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 42px;
+  pointer-events: none;
+  z-index: 40;
+  transition: opacity 0.5s ease;
+}
+
+.bloom-loader.fade-out {
+  opacity: 0;
+}
+
+.loader-card {
+  width: min(320px, calc(100vw - 36px));
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: rgba(6, 6, 10, 0.65);
+  border: 1px solid rgba(255, 227, 232, 0.18);
+  backdrop-filter: blur(12px);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.loader-eyebrow {
+  font-size: 9px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.loader-stage {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.loader-bar-track {
+  width: 100%;
+  height: 2px;
+  border-radius: 999px;
+  background: rgba(255, 227, 232, 0.14);
+  overflow: hidden;
+}
+
+.loader-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #8f001f, #c51d46, #fff9ff);
+  transition: width 0.2s linear;
+}
+
+.loader-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 9px;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .hud-panel {
+    top: auto;
+    bottom: 12px;
+    right: 12px;
+    left: 12px;
+    width: auto;
+    max-width: calc(100% - 24px);
+    box-sizing: border-box;
+    max-height: 46vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 10px;
+    gap: 7px;
+  }
+}

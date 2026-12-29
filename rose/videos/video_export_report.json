@@ -1,0 +1,29 @@
+{
+  "HolographicRubyRose_1080p_Landscape.mp4": {
+    "path": "D:\\art work\\rose\\videos\\HolographicRubyRose_1080p_Landscape.mp4",
+    "resolution": "1920x1080",
+    "fps": 30,
+    "frames": "1-600 (600 frames, 20.0s)",
+    "engine": "CYCLES_OPTIX_6SPP",
+    "render_time_s": 770.4,
+    "bytes": 4788107
+  },
+  "HolographicRubyRose_1080p_Portrait.mp4": {
+    "path": "D:\\art work\\rose\\videos\\HolographicRubyRose_1080p_Portrait.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "frames": "1-600 (600 frames, 20.0s)",
+    "engine": "CYCLES_OPTIX_6SPP",
+    "render_time_s": 766.7,
+    "bytes": 9684899
+  },
+  "HolographicRubyRose_4K_Landscape.mp4": {
+    "path": "D:\\art work\\rose\\videos\\HolographicRubyRose_4K_Landscape.mp4",
+    "resolution": "3840x2160",
+    "fps": 30,
+    "frames": "285-435 (151 frames, 5.0s)",
+    "engine": "CYCLES_OPTIX_6SPP",
+    "render_time_s": 2734.6,
+    "bytes": 4030267
+  }
+}

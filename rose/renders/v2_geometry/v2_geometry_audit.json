@@ -1,0 +1,44 @@
+{
+  "mesh_objects": 63,
+  "petal_count": 32,
+  "leaf_count": 7,
+  "sepal_count": 5,
+  "thorn_count": 10,
+  "dimensions_cm": {
+    "total_height_z": 65.42,
+    "flower_dia_x": 17.33,
+    "flower_dia_y": 18.25,
+    "flower_height_z": 12.22,
+    "leaf_span_x": 19.17,
+    "leaf_span_y": 3.57,
+    "stem_z_span": 53.04
+  },
+  "eval_tris": 368232,
+  "non_manifold": [],
+  "ngons": [],
+  "petal_overlap_count": 4,
+  "petal_overlaps": [
+    [
+      "01_Central",
+      "02_Central",
+      92
+    ],
+    [
+      "02_Central",
+      "03_Central",
+      78
+    ],
+    [
+      "03_Central",
+      "04_Central",
+      76
+    ],
+    [
+      "04_Central",
+      "05_Central",
+      28
+    ]
+  ],
+  "leaf_overlap_count": 0,
+  "leaf_overlaps": []
+}

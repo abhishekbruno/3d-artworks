@@ -1,0 +1,11 @@
+{
+  "platform": {
+    "asset_path": "/Game/Meshes/Platform/SM_CircularPlatform.SM_CircularPlatform",
+    "size_cm": [
+      100.08,
+      100.08,
+      12.06
+    ],
+    "tris_lod0": 0,
+    "lod_count": 1,
+    "slots": 
