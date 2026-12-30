@@ -1,0 +1,29 @@
+{
+  "blend_path": "D:\\3d-artworks\\eye\\01_DESIGN\\eye_guide_curves_rev2.blend",
+  "coordinate_system": "X=horizontal, Y=vertical (+Y up), Z=depth (+Z forward)",
+  "image_planes": 0,
+  "tex_image_nodes": 0,
+  "outer_oval_casing_removed": true,
+  "overall_bbox_min_m": [
+    -0.44138,
+    -0.26387,
+    -0.018
+  ],
+  "overall_bbox_max_m": [
+    0.46825,
+    0.32051,
+    0.07153
+  ],
+  "overall_span_cm": {
+    "X_width": 90.96,
+    "Y_height": 58.44,
+    "Z_depth": 8.95
+  },
+  "placement_guide_counts": {
+    "hero_spider_lilies": 21,
+    "medium_spider_lilies": 37,
+    "supporting_red_flowers": 80,
+    "sclera_rose_sockets": 109,
+    "iris_floral_sockets": 82
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "instanceCount": 621,
+    "drawCalls": 61,
+    "triangles": 2268982,
+    "instancedMeshCount": 54,
+    "coreMeshCount": 7,
+    "autoRotate": true,
+    "windStrength": 1,
+    "imgTagCount": 0
+  },
+  "uiCheck": {
+    "imgCount": 0,
+    "tableCount": 0,
+    "buttonTexts": [
+      "Front",
+      "3/4",
+      "Side",
+      "Rear",
+      "Macro",
+      "Auto",
+      "Reset",
+      "Full"
+    ]
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "motionBufferIdentical": false
+}

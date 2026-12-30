@@ -1,0 +1,13 @@
+{
+  "avgFrameMs": 43.09,
+  "avgFps": 23.21,
+  "recordedSamples": 921,
+  "totalFlowerInstances": 911,
+  "totalDetachmentEvents": 2,
+  "peakSimultaneousDetached": 1,
+  "minEyeEllipsoidRatio": 1.302,
+  "minFloorClearanceCm": 65.10,
+  "maxFrameJumpCm": 0.600,
+  "resetRestoredAll": true,
+  "framesCaptured": 180
+}

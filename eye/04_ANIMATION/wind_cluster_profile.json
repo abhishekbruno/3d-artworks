@@ -1,0 +1,25 @@
+{
+  "version": "3.2",
+  "windProfilesHz": {
+    "rose": 0.21,
+    "ruby_lily": 0.42,
+    "iris": 0.34,
+    "stamen_delayed": 0.95
+  },
+  "pupilDilationRange": [
+    0.97,
+    1.03
+  ],
+  "layerCounts": {
+    "IRIS_GoldenStarburst_Crown": 22,
+    "IRIS_MidAmber_Flowers": 46,
+    "IRIS_OuterBronze_Wreath": 31,
+    "IRIS_Radial_Filigrees": 32,
+    "SCLERA_PearlGardenRoses": 143,
+    "EYELIDS_Inner_Folds": 126,
+    "EYELIDS_Mid_SpiderLilies": 72,
+    "EYELIDS_Outer_Hero_SpiderLilies": 58,
+    "EYELIDS_Outer_Feathered_Accents": 130,
+    "REAR_360_Botanical_Crown": 229
+  }
+}

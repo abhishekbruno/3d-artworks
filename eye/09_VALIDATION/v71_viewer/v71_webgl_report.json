@@ -1,0 +1,61 @@
+{
+  "flightStats": {
+    "instanceCount": 911,
+    "drawCalls": 123,
+    "triangles": 4653242,
+    "instancedMeshCount": 114,
+    "coreMeshCount": 9,
+    "detachment": {
+      "active": 3,
+      "totalEvents": 3,
+      "aliveMotes": 0,
+      "stateSummary": [
+        "SM_Ruby_Hero_Open:DRIFTING:0.00",
+        "SM_Ruby_Hero_Open:DRIFTING:0.00",
+        "SM_Ruby_DetachedPetal:DRIFTING:0.00"
+      ]
+    },
+    "autoRotate": false,
+    "windStrength": 1,
+    "imgTagCount": 0
+  },
+  "dissStats": {
+    "instanceCount": 911,
+    "drawCalls": 123,
+    "triangles": 4653242,
+    "instancedMeshCount": 114,
+    "coreMeshCount": 9,
+    "detachment": {
+      "active": 3,
+      "totalEvents": 3,
+      "aliveMotes": 12,
+      "stateSummary": [
+        "SM_Ruby_Hero_Open:DISSOLVING:0.08",
+        "SM_Ruby_Hero_Open:DISSOLVING:0.08",
+        "SM_Ruby_DetachedPetal:DISSOLVING:0.08"
+      ]
+    },
+    "autoRotate": false,
+    "windStrength": 1,
+    "imgTagCount": 0
+  },
+  "resetStats": {
+    "instanceCount": 911,
+    "drawCalls": 123,
+    "triangles": 4653242,
+    "instancedMeshCount": 114,
+    "coreMeshCount": 9,
+    "detachment": {
+      "active": 0,
+      "totalEvents": 3,
+      "aliveMotes": 0,
+      "stateSummary": []
+    },
+    "autoRotate": false,
+    "windStrength": 1,
+    "imgTagCount": 0
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "flightChangedFromRest": true
+}

@@ -1,0 +1,166 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "launchProfile": "default Chrome flags [--no-sandbox], deviceScaleFactor=1.5",
+  "coldLoadWithoutReset": true,
+  "coldInfo": {
+    "stats": {
+      "instanceCount": 911,
+      "drawCalls": 123,
+      "triangles": 4653242,
+      "instancedMeshCount": 114,
+      "coreMeshCount": 9,
+      "detachment": {
+        "active": 0,
+        "totalEvents": 0,
+        "aliveMotes": 0,
+        "stateSummary": []
+      },
+      "autoRotate": true,
+      "windStrength": 1,
+      "imgTagCount": 0
+    },
+    "cam": {
+      "pos": [
+        -0.0199,
+        0.02,
+        1.3799
+      ],
+      "target": [
+        0,
+        0,
+        0.02
+      ]
+    },
+    "canvas": {
+      "w": 1920,
+      "h": 1080,
+      "rectW": 1280,
+      "rectH": 720
+    },
+    "ctxLost": 0,
+    "glInfo": {
+      "ver": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A68) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    }
+  },
+  "coldSample": {
+    "imgW": 1920,
+    "imgH": 1080,
+    "topLeft": [
+      0,
+      0,
+      0
+    ],
+    "topRight": [
+      0,
+      0,
+      0
+    ],
+    "bottomLeft": [
+      0,
+      0,
+      0
+    ],
+    "bottomRight": [
+      0,
+      0,
+      0
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ]
+  },
+  "flightChangedFromRest": true,
+  "flightStats": {
+    "instanceCount": 911,
+    "drawCalls": 123,
+    "triangles": 4653242,
+    "instancedMeshCount": 114,
+    "coreMeshCount": 9,
+    "detachment": {
+      "active": 3,
+      "totalEvents": 4,
+      "aliveMotes": 0,
+      "stateSummary": [
+        "SM_Ruby_Hero_Open:DETACHED:0.00",
+        "SM_Ruby_Hero_Open:DETACHED:0.00",
+        "SM_Ruby_DetachedPetal:DETACHED:0.00"
+      ]
+    },
+    "autoRotate": false,
+    "windStrength": 1,
+    "imgTagCount": 0
+  },
+  "dissStats": {
+    "instanceCount": 911,
+    "drawCalls": 123,
+    "triangles": 4653242,
+    "instancedMeshCount": 114,
+    "coreMeshCount": 9,
+    "detachment": {
+      "active": 3,
+      "totalEvents": 4,
+      "aliveMotes": 0,
+      "stateSummary": [
+        "SM_Ruby_Hero_Open:DRIFTING:0.00",
+        "SM_Ruby_Hero_Open:DRIFTING:0.00",
+        "SM_Ruby_DetachedPetal:DRIFTING:0.00"
+      ]
+    },
+    "autoRotate": false,
+    "windStrength": 1,
+    "imgTagCount": 0
+  },
+  "resetStats": {
+    "instanceCount": 911,
+    "drawCalls": 123,
+    "triangles": 4653242,
+    "instancedMeshCount": 114,
+    "coreMeshCount": 9,
+    "detachment": {
+      "active": 0,
+      "totalEvents": 4,
+      "aliveMotes": 0,
+      "stateSummary": []
+    },
+    "autoRotate": false,
+    "windStrength": 1,
+    "imgTagCount": 0
+  },
+  "responses": [
+    {
+      "status": 200,
+      "url": "/"
+    },
+    {
+      "status": 200,
+      "url": "/assets/index-gPrGVRcS.css"
+    },
+    {
+      "status": 200,
+      "url": "/assets/index-5qQxGgv3.js"
+    },
+    {
+      "status": 200,
+      "url": "/models/infinity_floral_eye_assets.glb"
+    },
+    {
+      "status": 200,
+      "url": "/models/infinity_floral_eye_instances.json"
+    },
+    {
+      "status": 200,
+      "url": "blob:/ef3f2078-62f4-448a-934c-b09ee216df1f"
+    },
+    {
+      "status": 200,
+      "url": "/textures/T_PetalVein_N.png"
+    }
+  ],
+  "failedReqs": [],
+  "consoleErrors": [],
+  "pageErrors": []
+}

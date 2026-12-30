@@ -1,0 +1,201 @@
+{
+  "version": "7.0",
+  "prototype_counts": {
+    "ruby": 13,
+    "rose": 4,
+    "iris": 9,
+    "total_botanical": 26
+  },
+  "anatomy_m": {
+    "aperture_width_m": 0.69,
+    "aperture_height_m": 0.2425,
+    "anatomical_depth_m": 0.364,
+    "iris_diameter_m": 0.292,
+    "pupil_diameter_m": 0.111,
+    "pupil_to_iris_ratio": 0.3801,
+    "corneal_forward_projection_m": 0.046,
+    "cornea_wall_thickness_m": 0.0022,
+    "cornea_ior": 1.376,
+    "floor_metallic": 0.12,
+    "floor_roughness": 0.15
+  },
+  "placement_diagnostics": {
+    "floating_instance_count": 0,
+    "out_of_region_count": 0,
+    "hero_hero_min_dist_m": 0.0487,
+    "hero_hero_overlap_violations": 0,
+    "hero_med_overlap_violations": 13,
+    "sup_sup_overlap_violations": 6,
+    "mean_surface_normal_dot": 0.9766
+  },
+  "ruby_size_hierarchy": {
+    "hero_count": 27,
+    "hero_pct": 8.4,
+    "medium_count": 103,
+    "medium_pct": 32.0,
+    "supporting_count": 192,
+    "supporting_pct": 59.6
+  },
+  "density_by_region": {
+    "upper_eyelid": {
+      "surface_area_m2": 0.072,
+      "flower_count": 152,
+      "avg_diameter_m": 0.0376,
+      "size_distribution": {
+        "hero": 8,
+        "medium": 48,
+        "supporting": 96
+      },
+      "avg_separation_m": 0.0143,
+      "estimated_overlap_pct": 95.0,
+      "estimated_negative_space_pct": 5.0
+    },
+    "lower_eyelid": {
+      "surface_area_m2": 0.052,
+      "flower_count": 110,
+      "avg_diameter_m": 0.0384,
+      "size_distribution": {
+        "hero": 8,
+        "medium": 36,
+        "supporting": 66
+      },
+      "avg_separation_m": 0.0138,
+      "estimated_overlap_pct": 95.0,
+      "estimated_negative_space_pct": 5.0
+    },
+    "inner_canthus": {
+      "surface_area_m2": 0.01,
+      "flower_count": 24,
+      "avg_diameter_m": 0.0378,
+      "size_distribution": {
+        "hero": 1,
+        "medium": 9,
+        "supporting": 14
+      },
+      "avg_separation_m": 0.0088,
+      "estimated_overlap_pct": 95.0,
+      "estimated_negative_space_pct": 5.0
+    },
+    "outer_canthus": {
+      "surface_area_m2": 0.012,
+      "flower_count": 27,
+      "avg_diameter_m": 0.0368,
+      "size_distribution": {
+        "hero": 1,
+        "medium": 10,
+        "supporting": 16
+      },
+      "avg_separation_m": 0.0087,
+      "estimated_overlap_pct": 95.0,
+      "estimated_negative_space_pct": 5.0
+    },
+    "left_sclera": {
+      "surface_area_m2": 0.036,
+      "flower_count": 113,
+      "avg_diameter_m": 0.0264,
+      "size_distribution": {
+        "hero": 17,
+        "medium": 12,
+        "supporting": 84
+      },
+      "avg_separation_m": 0.0158,
+      "estimated_overlap_pct": 85.1,
+      "estimated_negative_space_pct": 5.0
+    },
+    "right_sclera": {
+      "surface_area_m2": 0.036,
+      "flower_count": 99,
+      "avg_diameter_m": 0.0248,
+      "size_distribution": {
+        "hero": 9,
+        "medium": 11,
+        "supporting": 79
+      },
+      "avg_separation_m": 0.0149,
+      "estimated_overlap_pct": 55.9,
+      "estimated_negative_space_pct": 5.0
+    },
+    "iris": {
+      "surface_area_m2": 0.0573,
+      "flower_count": 177,
+      "avg_diameter_m": 0.0266,
+      "size_distribution": {
+        "hero": 53,
+        "medium": 50,
+        "supporting": 74
+      },
+      "avg_separation_m": 0.0101,
+      "estimated_overlap_pct": 72.0,
+      "estimated_negative_space_pct": 5.0
+    },
+    "outer_extensions": {
+      "surface_area_m2": 0.048,
+      "flower_count": 9,
+      "avg_diameter_m": 0.0618,
+      "size_distribution": {
+        "hero": 9,
+        "medium": 0,
+        "supporting": 0
+      },
+      "avg_separation_m": 0.1041,
+      "estimated_overlap_pct": 0.0,
+      "estimated_negative_space_pct": 59.4
+    }
+  },
+  "exports": {
+    "fbx_count": 35,
+    "total_instances": 911,
+    "layer_counts": {
+      "IRIS_InnerCups": 38,
+      "IRIS_MainBlossoms": 103,
+      "IRIS_LimbalTrans": 36,
+      "SCLERA_PearlGardenRoses": 212,
+      "EYELIDS_HeroLilies": 27,
+      "EYELIDS_MediumLilies": 103,
+      "EYELIDS_SupportClusters": 192,
+      "REAR_360_EyeballCrown": 200
+    },
+    "glb_bytes": 6386056,
+    "glb_color0_primitives": "114/123",
+    "total_ue_instanced_polygons": 3763263,
+    "prototype_poly_counts_ue5": {
+      "SM_Ruby_Hero_Open": 4527,
+      "SM_Ruby_Hero_Recurved": 4523,
+      "SM_Ruby_Hero_Graceful": 4524,
+      "SM_Ruby_Med_A": 2291,
+      "SM_Ruby_Med_B": 2317,
+      "SM_Ruby_Med_C": 2321,
+      "SM_Ruby_Med_D": 2114,
+      "SM_Ruby_Med_E": 2298,
+      "SM_Ruby_Sup_BudA": 940,
+      "SM_Ruby_Sup_BudB": 1060,
+      "SM_Ruby_Sup_SprigC": 1970,
+      "SM_Ruby_Sup_CupD": 1061,
+      "SM_Ruby_Sup_MicroE": 929,
+      "SM_PearlRose_Hero_A": 15615,
+      "SM_PearlRose_Hero_B": 14646,
+      "SM_PearlRose_Medium_C": 11276,
+      "SM_PearlRose_Small_D": 8833,
+      "SM_Iris_InnerCup_A": 2333,
+      "SM_Iris_InnerCup_B": 2618,
+      "SM_Iris_InnerRosette_C": 2192,
+      "SM_Iris_HeroGold_A": 3927,
+      "SM_Iris_HeroGold_B": 3989,
+      "SM_Iris_ElongatedAmber_C": 1809,
+      "SM_Iris_BronzeHeart_D": 3160,
+      "SM_Iris_LimbalTrans_E": 3008,
+      "SM_Iris_LimbalTrans_F": 1994,
+      "SM_Sclera_IvoryBed": 784,
+      "SM_Upper_EyelidCushion": 1560,
+      "SM_Lower_EyelidCushion": 1560,
+      "SM_Rear_BotanicalGlobe": 1584,
+      "SM_Pupil_RecessedBowl": 1089,
+      "SM_Limbal_OrganicRoots": 768,
+      "SM_Cornea_OpticalDome": 2368,
+      "SM_Lower_TearMeniscus": 322,
+      "SM_Eyelashes_Obsidian": 5970
+    },
+    "material_count": 23,
+    "render_exposure_ev": 0.0
+  }
+}

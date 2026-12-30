@@ -1,0 +1,131 @@
+{
+  "image_path": "D:\\3d-artworks\\eye\\00_REFERENCE\\original_eye_reference.png",
+  "image_dimensions_px": {
+    "width": 864,
+    "height": 1536
+  },
+  "normalization": "overall_artwork_width = 1.000 m",
+  "px_per_meter": 833.0,
+  "artwork_bbox_px": {
+    "x0": 2,
+    "y0": 449,
+    "x1": 835,
+    "y1": 1115,
+    "width": 833,
+    "height": 666,
+    "aspect_w_over_h": 1.2508
+  },
+  "artwork_bbox_norm_m": {
+    "width_X": 1.0,
+    "height_Y": 0.7995
+  },
+  "aperture_px": {
+    "x0": 170,
+    "x1": 704,
+    "y0": 646,
+    "y1": 912,
+    "width": 534,
+    "height": 266,
+    "aspect_w_over_h": 2.0075,
+    "pct_of_artwork_width": 64.11,
+    "height_pct_of_aperture_width": 49.81
+  },
+  "aperture_norm_m": {
+    "width_X": 0.6411,
+    "height_Y": 0.3193,
+    "inner_canthus_xy": [
+      -0.2983,
+      -0.0312
+    ],
+    "outer_canthus_xy": [
+      0.3427,
+      -0.0192
+    ]
+  },
+  "iris_px": {
+    "center_xy": [
+      431.66,
+      770.95
+    ],
+    "horizontal_diam": 251,
+    "vertical_span": 235,
+    "diam_pct_of_aperture_width": 47.0
+  },
+  "iris_norm_m": {
+    "center_xy": [
+      0.0158,
+      0.0133
+    ],
+    "diameter": 0.3013,
+    "radius": 0.1507
+  },
+  "pupil_px": {
+    "center_xy": [
+      431.66,
+      770.95
+    ],
+    "area_px": 13019,
+    "diameter": 128.75,
+    "diam_pct_of_iris": 51.29
+  },
+  "pupil_norm_m": {
+    "center_xy": [
+      0.0158,
+      0.0133
+    ],
+    "diameter": 0.1546,
+    "radius": 0.0773
+  },
+  "sclera_halves_px": {
+    "left": {
+      "x_min": 170,
+      "x_max": 423,
+      "y_min": 668,
+      "y_max": 913,
+      "width_px": 253,
+      "height_px": 245,
+      "area_px": 20477
+    },
+    "right": {
+      "x_min": 433,
+      "x_max": 705,
+      "y_min": 676,
+      "y_max": 913,
+      "width_px": 272,
+      "height_px": 237,
+      "area_px": 17368
+    }
+  },
+  "red_floral_bands_px": {
+    "upper_total_height": 277,
+    "upper_pct_of_aperture_width": 51.87,
+    "lower_total_height": 317,
+    "lower_pct_of_aperture_width": 59.36
+  },
+  "sampled_palettes_hex": {
+    "ruby_red": {
+      "dark_p20": "#2E0700",
+      "mid_p50": "#4A1117",
+      "highlight_p88": "#763B3F",
+      "sample_count": 241101
+    },
+    "white_roses": {
+      "dark_p20": "#252420",
+      "mid_p50": "#73726E",
+      "highlight_p88": "#C4C3C1",
+      "sample_count": 37845
+    },
+    "amber_bronze_iris": {
+      "dark_p20": "#351700",
+      "mid_p50": "#493826",
+      "highlight_p88": "#847058",
+      "sample_count": 22332
+    },
+    "pupil": {
+      "dark_p20": "#070000",
+      "mid_p50": "#040601",
+      "highlight_p88": "#09090B",
+      "sample_count": 13019
+    }
+  }
+}
